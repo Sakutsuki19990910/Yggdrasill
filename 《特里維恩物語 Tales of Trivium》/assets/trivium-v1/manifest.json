@@ -1,0 +1,242 @@
+{
+  "tab": {
+    "original": [
+      2172,
+      724
+    ],
+    "web": [
+      450,
+      99
+    ],
+    "roi": [
+      59,
+      110,
+      2113,
+      564
+    ],
+    "original_bytes": 1381134,
+    "web_bytes": 12414,
+    "edge_alpha": [
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  "rail": {
+    "original": [
+      1374,
+      1145
+    ],
+    "web": [
+      600,
+      38
+    ],
+    "roi": [
+      30,
+      531,
+      1345,
+      615
+    ],
+    "original_bytes": 313533,
+    "web_bytes": 14524,
+    "edge_alpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "reading-corner": {
+    "original": [
+      1254,
+      1254
+    ],
+    "web": [
+      382,
+      390
+    ],
+    "roi": [
+      15,
+      5,
+      1227,
+      1243
+    ],
+    "original_bytes": 1350014,
+    "web_bytes": 35120,
+    "edge_alpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "journal-corner": {
+    "original": [
+      1254,
+      1254
+    ],
+    "web": [
+      285,
+      273
+    ],
+    "roi": [
+      21,
+      11,
+      1232,
+      1173
+    ],
+    "original_bytes": 894526,
+    "web_bytes": 16816,
+    "edge_alpha": [
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  "toolbar": {
+    "original": [
+      724,
+      2172
+    ],
+    "web": [
+      162,
+      628
+    ],
+    "roi": [
+      83,
+      6,
+      640,
+      2165
+    ],
+    "original_bytes": 1807814,
+    "web_bytes": 28734,
+    "edge_alpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "button": {
+    "original": [
+      2172,
+      724
+    ],
+    "web": [
+      660,
+      206
+    ],
+    "roi": [
+      17,
+      20,
+      2157,
+      689
+    ],
+    "original_bytes": 2745579,
+    "web_bytes": 48090,
+    "edge_alpha": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "thought": {
+    "original": [
+      1881,
+      836
+    ],
+    "web": [
+      1080,
+      482
+    ],
+    "roi": [
+      8,
+      2,
+      1873,
+      834
+    ],
+    "original_bytes": 2067164,
+    "web_bytes": 78286,
+    "edge_alpha": [
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  "divider": {
+    "original": [
+      2172,
+      724
+    ],
+    "web": [
+      1500,
+      132
+    ],
+    "roi": [
+      104,
+      275,
+      2068,
+      448
+    ],
+    "original_bytes": 313129,
+    "web_bytes": 52056,
+    "edge_alpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "title": {
+    "original": [
+      2172,
+      724
+    ],
+    "web": [
+      1500,
+      383
+    ],
+    "roi": [
+      0,
+      84,
+      2172,
+      638
+    ],
+    "original_bytes": 1714297,
+    "web_bytes": 122098,
+    "edge_alpha": [
+      0,
+      1,
+      48,
+      184
+    ]
+  },
+  "paper": {
+    "original": [
+      1254,
+      1254
+    ],
+    "web": [
+      768,
+      768
+    ],
+    "roi": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "original_bytes": 4019698,
+    "web_bytes": 226082,
+    "edge_alpha": [
+      1,
+      1,
+      1,
+      1
+    ]
+  }
+}
