@@ -1,0 +1,4 @@
+全字庫正楷體 TW-Kai，數位發展部，依政府資料開放授權條款第1版使用。此為開場網頁所需文字的 WOFF2 子集。
+https://data.gov.tw/dataset/5961
+https://data.gov.tw/license
+https://data.cns11643.gov.tw/opendata/Fonts_Kai.zip
